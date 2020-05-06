@@ -1,7 +1,3 @@
-lokalen und online-repo auf einen Stand bringen (git push, git commit "message")
-IDE schließen
-.classpath im lokalen repo löschen
-git pull && git merge origin/master
 in der IDE das verzeichnis als Mavenprojekt öffnen:
 
 Eclipse:
